@@ -2,3 +2,4 @@ Cabeza
 Cuerpo
 Brazos
 Piernas
+Pies
