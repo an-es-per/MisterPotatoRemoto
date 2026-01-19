@@ -3,3 +3,4 @@ Cuerpo
 Brazos
 Piernas
 Pies
+Delantal
