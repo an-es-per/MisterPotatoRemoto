@@ -3,8 +3,5 @@ Cuerpo
 Brazos
 Piernas
 Pies
-<<<<<<< HEAD
 Zapatos
-=======
 Delantal
->>>>>>> MamaPotato
